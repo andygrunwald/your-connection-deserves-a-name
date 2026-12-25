@@ -2,7 +2,7 @@ module github.com/andygrunwald/your-connection-deserves-a-name/oracle/go
 
 go 1.23.0
 
-toolchain go1.24.2
+toolchain go1.27.5
 
 require github.com/godror/godror v0.50.0
 
