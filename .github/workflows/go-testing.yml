@@ -19,10 +19,11 @@ on:
 
 jobs:
   go:
-    name: build / fmt / vet / staticcheck
+    name: build / fmt / vet / staticcheck (${{ matrix.dir }}${{ matrix.go == 'oldstable' && ', oldstable' || '' }})
     strategy:
       fail-fast: false
       matrix:
+        go: [stable, oldstable]
         dir: [
           "mongodb/go",
           "mssql/go",
@@ -42,7 +43,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: stable
+          go-version: ${{ matrix.go }}
 
       - name: Run go build .
         run: go build
