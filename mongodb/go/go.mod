@@ -2,7 +2,7 @@ module github.com/andygrunwald/your-connection-deserves-a-name/mongodb/go
 
 go 1.25.0
 
-require go.mongodb.org/mongo-driver v1.17.9
+require go.mongodb.org/mongo-driver v1.17.10
 
 require (
 	github.com/golang/snappy v0.0.4 // indirect
