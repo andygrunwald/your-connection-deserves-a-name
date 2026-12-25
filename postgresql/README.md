@@ -4,7 +4,7 @@
 
 Examples on how to assign a particular name to a [PostgreSQL](https://www.postgresql.org/) connection.
 
-Programmming languages:
+Programming languages:
 
 - [Go](./go)
 

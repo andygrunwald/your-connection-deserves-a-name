@@ -4,7 +4,7 @@
 
 Examples on how to assign a particular name to a [RabbitMQ](https://www.rabbitmq.com/) connection.
 
-Programmming languages:
+Programming languages:
 
 - [Go](./go)
 - [PHP](./php)

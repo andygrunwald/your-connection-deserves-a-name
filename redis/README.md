@@ -4,7 +4,7 @@
 
 Examples on how to assign a particular name to a [redis](https://redis.io/) connection.
 
-Programmming languages:
+Programming languages:
 
 - [Go](./go)
 - [PHP](./php)

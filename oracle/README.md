@@ -4,7 +4,7 @@
 
 Examples on how to assign a particular name to a [Oracle Database](https://www.oracle.com/de/database/technologies/appdev/xe.html) connection.
 
-Programmming languages:
+Programming languages:
 
 - [Go](./go)
 - [Java](./java)

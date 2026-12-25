@@ -4,7 +4,7 @@
 
 Examples on how to assign a particular name to a [MSSQL / SQL-Server](https://www.microsoft.com/en-us/sql-server/sql-server-2019) connection.
 
-Programmming languages:
+Programming languages:
 
 - [Go](./go)
 
@@ -40,7 +40,7 @@ SELECT
     loginame,
     cmd
 FROM sys.sysprocesses
-WHERE program_name != \"\";
+WHERE program_name != "";
 ```
 
 The result should look similar to:

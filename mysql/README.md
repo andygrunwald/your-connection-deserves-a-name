@@ -4,7 +4,7 @@
 
 Examples on how to assign a particular name to a [MySQL](https://www.mysql.com/) connection.
 
-Programmming languages:
+Programming languages:
 
 - [Python (with PyMySQL)](./python-PyMySQL)
 - [Python (with mysql-connector-python)](./python-mysql-connector-python)

@@ -4,7 +4,7 @@
 
 Examples on how to assign a particular name to a [NATS.io](https://nats.io/) connection.
 
-Programmming languages:
+Programming languages:
 
 - [Go](./go)
 
