@@ -29,7 +29,7 @@ This repository provides you example code for various systems in different progr
 If you
 
 * know a system that supports connection naming, and it is not listed here
-* miss a programing language example in your favorite language
+* miss a programming language example in your favorite language
 
 let us know in either of two ways:
 
@@ -37,3 +37,7 @@ let us know in either of two ways:
 2. or [create a Pull Request](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/working-with-your-remote-repository-on-github-or-github-enterprise/creating-an-issue-or-pull-request#creating-a-pull-request) with the implementation.
 
 We are happy to extend this project.
+
+## License
+
+This project is released under the terms of the [MIT license](./LICENSE).
