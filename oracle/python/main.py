@@ -1,6 +1,6 @@
 from datetime import datetime
 import time
-import cx_Oracle
+import oracledb
 
 
 def output(message:str):
@@ -24,11 +24,10 @@ action     = "main"
 dsn = oracle_address
 output(f"Connecting to Oracle on {dsn}");
 
-connection = cx_Oracle.connect(
+connection = oracledb.connect(
                 user=oracle_username,
                 password=oracle_password,
-                dsn=dsn,
-                encoding="UTF-8")
+                dsn=dsn)
 
 with connection:
     connection.client_identifier = connection_name
