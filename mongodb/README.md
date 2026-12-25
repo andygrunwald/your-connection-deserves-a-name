@@ -16,7 +16,7 @@ The property is called [`appName`](https://docs.mongodb.com/manual/reference/con
 
 ```go
 dsn := "mongodb://root:secret@127.0.0.1:27017/?appName=currency-conversion-app"
-client, err := mongo.Connect(ctx, options.Client().ApplyURI(dsn))
+client, err := mongo.Connect(options.Client().ApplyURI(dsn))
 ```
 
 To see which clients are connected (incl. their application name), you can query `db.currentOp()`:
